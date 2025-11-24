@@ -95,6 +95,15 @@ Card(
     ),
   ),
 ),
+const SizedBox(height: 12),
+const Text(
+  "1nkuss",
+  style: TextStyle(
+    color: Colors.white,
+    fontSize: 20,
+    fontWeight: FontWeight.bold,
+  ),
+),
 
     ],
   ),
