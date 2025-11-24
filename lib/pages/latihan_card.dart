@@ -90,7 +90,7 @@ Card(
     shape: BoxShape.circle,
     border: Border.all(color: Colors.white, width: 4),
     image: const DecorationImage(
-      image: AssetImage('assets/images/logo_energi.jpg'),
+      image: AssetImage('assets/images/logo_energi1.jpg'),
       fit: BoxFit.cover,
     ),
   ),
