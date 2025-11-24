@@ -132,6 +132,48 @@ class DashboardPage extends StatelessWidget {
                 ),
               ),
             ),
+             const SizedBox(height: 10),
+Card(
+  elevation: 5.0,
+  margin: const EdgeInsets.all(16.0),
+  shadowColor: Colors.black.withValues(alpha: 0.2),
+  shape: RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(16),
+  ),
+  child: Column(
+    mainAxisSize: MainAxisSize.min,
+    children: const [
+      ListTile(
+        leading: Icon(
+          Icons.install_desktop_rounded,
+          size: 50,
+          color: Colors.deepPurple,
+        ),
+        title: Text(
+          'Belum ada judul',
+          style: TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.bold,
+            color: Colors.black87,
+          ),
+        ),
+        subtitle: Text(
+          'sebuah judul lagu dari Iwan Fals',
+          style: TextStyle(color: Colors.black54),
+        ),
+      ),
+      Padding(
+        padding: EdgeInsets.all(16.0),
+        child: Text(
+          'Card dapat di isi berbagai widget seperti text, image, button, dan lainnya.',
+          style: TextStyle(color: Colors.black87, height: 1.4),
+          textAlign: TextAlign.justify,
+        ),
+      ),
+    ],
+  ),
+),
+
           ],
         ),
       ),
