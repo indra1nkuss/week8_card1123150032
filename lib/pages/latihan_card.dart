@@ -17,7 +17,7 @@ class DashboardPage extends StatelessWidget {
             const Text("Card with color"),
             const SizedBox(height: 8),
 
-            // 🔹 Card 1: Tentang Saya
+            
             Card(
               elevation: 8,
               shape: RoundedRectangleBorder(
@@ -53,7 +53,7 @@ class DashboardPage extends StatelessWidget {
 
             const SizedBox(height: 20),
 
-            // 🔹 Card 2: Profil / Credit Card Style
+            
             Card(
               elevation: 10,
               shape: RoundedRectangleBorder(
@@ -83,7 +83,7 @@ class DashboardPage extends StatelessWidget {
                       const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
                   child: Column(
                     children: [
-                      // Foto profil bundar
+                      
                       Container(
                         width: 80,
                         height: 80,
@@ -116,7 +116,7 @@ class DashboardPage extends StatelessWidget {
                       ),
                       const SizedBox(height: 20),
 
-                      // Statistik
+                      
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                         children: const [
@@ -150,7 +150,7 @@ Card(
           color: Colors.deepPurple,
         ),
         title: Text(
-          'Belum ada judul',
+          'Abba ',
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
@@ -158,14 +158,14 @@ Card(
           ),
         ),
         subtitle: Text(
-          'sebuah judul lagu dari Iwan Fals',
+          'Winter Take its All',
           style: TextStyle(color: Colors.black54),
         ),
       ),
       Padding(
         padding: EdgeInsets.all(16.0),
         child: Text(
-          'Card dapat di isi berbagai widget seperti text, image, button, dan lainnya.',
+          'Ini adalah lagu kesukaan saya.',
           style: TextStyle(color: Colors.black87, height: 1.4),
           textAlign: TextAlign.justify,
         ),
@@ -303,7 +303,7 @@ child: Column(
   }
 }
 
-// 🔹 Widget kecil untuk angka + label
+
 class _StatItem extends StatelessWidget {
   final String value;
   final String label;
@@ -335,7 +335,7 @@ class _StatItem extends StatelessWidget {
   }
 }
 
-// 🔹 Garis vertikal pemisah statistik
+
 class _VerticalDivider extends StatelessWidget {
   const _VerticalDivider();
 
