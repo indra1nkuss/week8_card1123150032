@@ -16,12 +16,14 @@ class DashboardPage extends StatelessWidget {
           children: [
             const Text("Card with color"),
             const SizedBox(height: 8),
+
+            // 🔹 Card 1: Tentang Saya
             Card(
               elevation: 8,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(12),
               ),
-              shadowColor: Colors.black.withOpacity(0.2), // ✅ diperbaiki
+              shadowColor: Colors.black.withOpacity(0.2),
               child: const Padding(
                 padding: EdgeInsets.all(16),
                 child: Column(
@@ -36,7 +38,7 @@ class DashboardPage extends StatelessWidget {
                     ),
                     SizedBox(height: 8),
                     Text(
-                      "Semuanya akan indah pada waktunya ya. jadi semua orang",
+                      "Semuanya akan indah pada waktunya ya. Jadi semua orang harus tetap semangat menjalani hari-harinya dengan penuh harapan dan kerja keras.",
                       style: TextStyle(
                         fontSize: 14,
                         color: Colors.black87,
@@ -48,75 +50,73 @@ class DashboardPage extends StatelessWidget {
                 ),
               ),
             ),
-          ],
-        ),
-      ),
-    );
-  }
-}
 
-Card(
-  elevation: 10,
-  shape: RoundedRectangleBorder(
-    borderRadius: BorderRadius.circular(16),
-  ),
-  clipBehavior: Clip.antiAlias,
-  child: Container(
-    width: double.infinity,
-    decoration: BoxDecoration(
-      gradient: const LinearGradient(
-        colors: [Color(0xFFEB001B), Color(0xFF3A47D5)],
-        begin: Alignment.topLeft,
-        end: Alignment.bottomRight,
-      ),
-      boxShadow: [
-  BoxShadow(
-    color: Colors.black.withValues(alpha: 0.2),
-    blurRadius: 12,
-    spreadRadius: 2,
-    offset: const Offset(0, 6),
-  ),
-],
-      borderRadius: BorderRadius.circular(16),
-    ),
-    child: Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
-  child: Column(
-    children: const [
-      Container(
-  width: 80,
-  height: 80,
-  decoration: BoxDecoration(
-    shape: BoxShape.circle,
-    border: Border.all(color: Colors.white, width: 4),
-    image: const DecorationImage(
-      image: AssetImage('assets/images/logo_energi1.jpg'),
-      fit: BoxFit.cover,
-    ),
-  ),
-),
-const SizedBox(height: 12),
-const Text(
-  "1nkuss",
-  style: TextStyle(
-    color: Colors.white,
-    fontSize: 20,
-    fontWeight: FontWeight.bold,
-  ),
-),
- ),
-                        padding: const EdgeInsets.symmetric(
-                            horizontal: 12, vertical: 6),
-                        child: const Text(
-                          "Consultant Energy",
-                          style: TextStyle(
-                            color: Colors.white,
-                            fontWeight: FontWeight.bold,
-                            fontSize: 14,
+            const SizedBox(height: 20),
+
+            // 🔹 Card 2: Profil / Credit Card Style
+            Card(
+              elevation: 10,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+              ),
+              clipBehavior: Clip.antiAlias,
+              child: Container(
+                width: double.infinity,
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Color(0xFFEB001B), Color(0xFF3A47D5)],
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                  ),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.2),
+                      blurRadius: 12,
+                      spreadRadius: 2,
+                      offset: const Offset(0, 6),
+                    ),
+                  ],
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Padding(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+                  child: Column(
+                    children: [
+                      // Foto profil bundar
+                      Container(
+                        width: 80,
+                        height: 80,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          border: Border.all(color: Colors.white, width: 4),
+                          image: const DecorationImage(
+                            image: AssetImage('assets/images/logo_energi1.jpg'),
+                            fit: BoxFit.cover,
                           ),
                         ),
                       ),
+                      const SizedBox(height: 12),
+                      const Text(
+                        "1nkuss",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 20,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const SizedBox(height: 6),
+                      const Text(
+                        "Consultant Energy",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 14,
+                        ),
+                      ),
                       const SizedBox(height: 20),
+
+                      // Statistik
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                         children: const [
@@ -132,12 +132,15 @@ const Text(
                 ),
               ),
             ),
-            const SizedBox(height: 10),
-    ],
-  ),
-),
+          ],
+        ),
+      ),
+    );
+  }
+}
 
-    class _StatItem extends StatelessWidget {
+// 🔹 Widget kecil untuk angka + label
+class _StatItem extends StatelessWidget {
   final String value;
   final String label;
 
@@ -160,7 +163,7 @@ const Text(
           label,
           style: TextStyle(
             fontSize: 13,
-            color: Colors.white.withValues(alpha: 0.7),
+            color: Colors.white.withOpacity(0.7),
           ),
         ),
       ],
@@ -168,6 +171,7 @@ const Text(
   }
 }
 
+// 🔹 Garis vertikal pemisah statistik
 class _VerticalDivider extends StatelessWidget {
   const _VerticalDivider();
 
@@ -176,11 +180,7 @@ class _VerticalDivider extends StatelessWidget {
     return Container(
       width: 1,
       height: 35,
-      color: Colors.white.withValues(alpha: 0.4),
+      color: Colors.white.withOpacity(0.4),
     );
   }
 }
-
-  ),
-),
-
