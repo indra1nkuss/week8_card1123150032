@@ -173,6 +173,23 @@ Card(
     ],
   ),
 ),
+const SizedBox(height: 20),
+
+Card(
+  elevation: 8,
+  shape: RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(20),
+  ),
+  child: Container(
+    width: 340,
+    height: 200,
+    decoration: BoxDecoration(
+      color: const Color(0xFF1E3A8A),
+      borderRadius: BorderRadius.circular(20),
+    ),
+  ),
+),
+
 
           ],
         ),
