@@ -79,6 +79,13 @@ Card(
 ],
       borderRadius: BorderRadius.circular(16),
     ),
+    child: Padding(
+  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+  child: Column(
+    children: const [],
+  ),
+),
+
     child: const SizedBox(height: 200),
   ),
 ),
