@@ -104,7 +104,35 @@ const Text(
     fontWeight: FontWeight.bold,
   ),
 ),
-
+ ),
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 12, vertical: 6),
+                        child: const Text(
+                          "Consultant Energy",
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 14,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                        children: const [
+                          _StatItem(value: "100", label: "Certificated"),
+                          _VerticalDivider(),
+                          _StatItem(value: "25 year", label: "Experience"),
+                          _VerticalDivider(),
+                          _StatItem(value: "250", label: "Project"),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
     ],
   ),
 ),
