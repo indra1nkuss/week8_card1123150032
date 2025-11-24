@@ -224,8 +224,73 @@ child: Column(
         fontWeight: FontWeight.w500,
       ),
     ),
+     const Spacer(),
+     Row(
+  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+  crossAxisAlignment: CrossAxisAlignment.end,
+  children: [
+    Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: const [
+        Text("Expiry Date",
+            style: TextStyle(color: Colors.white70, fontSize: 12)),
+        Text("24/2000",
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 14,
+              fontWeight: FontWeight.bold,
+            )),
+      ],
+    ),
+    Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: const [
+        Text("CVV", style: TextStyle(color: Colors.white70, fontSize: 12)),
+        Text("6986",
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 14,
+              fontWeight: FontWeight.bold,
+            )),
+      ],
+    ),
+    Row(
+      children: [
+        Stack(
+          children: [
+            Container(
+              width: 30,
+              height: 30,
+              decoration: const BoxDecoration(
+                color: Color(0xFFEB001B),
+                shape: BoxShape.circle,
+              ),
+            ),
+            Container(
+              margin: const EdgeInsets.only(left: 15),
+              width: 30,
+              height: 30,
+              decoration: const BoxDecoration(
+                color: Color(0xFFF79E1B),
+                shape: BoxShape.circle,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(width: 8),
+        const Text(
+          "Mastercard",
+          style: TextStyle(
+            color: Colors.white,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ],
+    ),
   ],
+),
 
+  ],
     ),
   ),
 ),
