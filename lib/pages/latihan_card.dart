@@ -82,11 +82,25 @@ Card(
     child: Padding(
   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
   child: Column(
-    children: const [],
+    children: const [
+      Container(
+  width: 80,
+  height: 80,
+  decoration: BoxDecoration(
+    shape: BoxShape.circle,
+    border: Border.all(color: Colors.white, width: 4),
+    image: const DecorationImage(
+      image: AssetImage('assets/images/logo_energi.jpg'),
+      fit: BoxFit.cover,
+    ),
   ),
 ),
 
-    child: const SizedBox(height: 200),
+    ],
+  ),
+),
+
+    c
   ),
 ),
 
