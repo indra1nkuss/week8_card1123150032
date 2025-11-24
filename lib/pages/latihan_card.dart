@@ -186,6 +186,46 @@ Card(
     decoration: BoxDecoration(
       color: const Color(0xFF1E3A8A),
       borderRadius: BorderRadius.circular(20),
+       boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withValues(alpha: 0.2),
+                      blurRadius: 10,
+                      offset: const Offset(0, 6),
+                    ),
+                  ],
+                ),
+                padding: const EdgeInsets.all(20),
+child: Column(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      children: const [
+        Icon(Icons.credit_card, color: Colors.white70, size: 32),
+        Icon(Icons.contactless, color: Colors.white54, size: 32),
+      ],
+    ),
+    const SizedBox(height: 20),
+    const Text(
+      "5521  1144  4555  7772",
+      style: TextStyle(
+        color: Colors.white,
+        fontSize: 22,
+        letterSpacing: 2,
+        fontWeight: FontWeight.bold,
+      ),
+    ),
+    const SizedBox(height: 16),
+    const Text(
+      "Gus 1nkuss",
+      style: TextStyle(
+        color: Colors.white,
+        fontSize: 16,
+        fontWeight: FontWeight.w500,
+      ),
+    ),
+  ],
+
     ),
   ),
 ),
