@@ -36,7 +36,7 @@ class DashboardPage extends StatelessWidget {
                     ),
                     SizedBox(height: 8),
                     Text(
-                      "An enthusiast in information technology (Digital Sign, Blockchain, etc), with more than 20 years of experiences in the payment industry.",
+                      "Semuanya akan indah pada waktunya ya. jadi semua orang",
                       style: TextStyle(
                         fontSize: 14,
                         color: Colors.black87,
@@ -54,3 +54,24 @@ class DashboardPage extends StatelessWidget {
     );
   }
 }
+
+Card(
+  elevation: 10,
+  shape: RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(16),
+  ),
+  clipBehavior: Clip.antiAlias,
+  child: Container(
+    width: double.infinity,
+    decoration: BoxDecoration(
+      gradient: const LinearGradient(
+        colors: [Color(0xFFEB001B), Color(0xFF3A47D5)],
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+      ),
+      borderRadius: BorderRadius.circular(16),
+    ),
+    child: const SizedBox(height: 200),
+  ),
+),
+
