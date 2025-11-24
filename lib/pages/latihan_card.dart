@@ -69,6 +69,14 @@ Card(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
       ),
+      boxShadow: [
+  BoxShadow(
+    color: Colors.black.withValues(alpha: 0.2),
+    blurRadius: 12,
+    spreadRadius: 2,
+    offset: const Offset(0, 6),
+  ),
+],
       borderRadius: BorderRadius.circular(16),
     ),
     child: const SizedBox(height: 200),
